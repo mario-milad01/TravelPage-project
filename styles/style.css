@@ -1,0 +1,199 @@
+body{
+    margin: 0;
+    box-sizing: border-box;
+    background-color: rgb(212, 249, 255);
+    
+}
+nav{
+    width: 40%;
+    text-align: right;
+}
+header  .continer{
+    background-color:transparent;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+
+}
+aside{
+    display: none;
+}
+.hamburger_btn{
+    width: 3rem;
+    height: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    display: none;
+}
+.hamburger_btn span{
+    width: 100%;
+    height: 0.3rem;
+    background-color: white;  
+}
+
+header a{
+    font-family: 'oleo script',sans-serif;
+    color: rgb(226, 226, 62);
+    font-size: 3rem;
+    text-decoration: none;
+    padding: 1.56rem 0.625rem;
+}
+
+nav a{
+    font-size: 1.25rem;
+    padding: 1.56rem 0.93rem;
+    margin-left: 1.25rem;
+    font-family: sans-serif;
+    font-weight: 700;
+}
+nav a:hover{
+    color: rgb(255, 255, 0);
+}
+.mid_box_content a:hover{
+    background-color:rgb(211, 211, 65);
+}
+.back_img{
+    background-image: url(../imges/ocean.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 80vh;
+}
+.back_img .mid_box_content h1{
+    margin: 0 auto 1rem auto;
+}
+.back_img .mid_box_content p{
+    margin: 1.2rem auto 2rem auto;
+}
+.back_img .mid_box_content{
+    text-align: center;
+    background-color: rgba(51, 47, 47, 0.8);
+    border-radius: 5px;
+    box-shadow: 0.125rem 0.125rem 0.31rem rgb(68, 67,67);
+    width: 40%;
+    margin: auto;
+    color: white;
+    padding: 1rem 3rem;
+    position: relative;
+    top: 18.75rem;
+}
+.mid_box_content a{
+    background-color: rgb(252, 252, 28);
+    border-radius: 4px;
+    padding: 0.625rem 0.625rem;
+    text-decoration: none;
+    font-size: 1.25rem;
+    color: rgb(32, 11, 122);
+}
+.highlights{
+    text-align: center;
+}
+.highlights h2{
+    font-family: 'Raleway',sans-serif;
+    font-size: 1.87rem;
+    font-weight: 300;
+}
+.item{
+    text-align: center;
+    width: 33%;
+    padding: 1rem;
+    
+}
+#miami{
+    background-image: url(../imges/miami.jpg);
+    height: 12.5rem;
+    background-position: center;
+    background-size: cover;
+    border-radius: 8px;
+    box-shadow: 2px 2px 4px rgb(0, 0, 10);
+    overflow: hidden;
+    position: relative;
+}
+#germany{
+    background-image: url(../imges/munich.jpg);
+    height: 12.5rem;
+    background-position: center;
+    background-size: cover;
+    border-radius: 8px;
+    box-shadow: 125rem 125rem 0.25rem rgb(0, 0, 10);
+    overflow: hidden;
+    position: relative;
+}
+#spain{
+    background-image: url(../imges/barcelona.jpg);
+    height: 12.5rem;
+    background-position: center;
+    background-size: cover;
+    border-radius: 8px;
+    box-shadow: 125rem 125rem 0.25rem rgb(0, 0, 10);
+    overflow: hidden;
+    position: relative;
+}
+.places {
+    margin: auto;
+    display: flex;
+}
+.item a{
+    text-decoration: none;
+    color: rgb(15, 151, 117);
+}
+.hidden_discribtion{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color:transparent;
+    color: white;
+
+    
+}
+.item .hidden_discribtion p{
+    position: relative;
+    width: 100%;
+    left: 110%;
+    transition: left 1s 1s;
+}
+.hidden_discribtion h2{
+    position: relative;
+    left: 110%;
+    width: 100%;
+    padding: 0.7rem;
+    margin: 0;
+    transition: left 1s; 
+} 
+.item:hover .hidden_discribtion{
+    background-color:  rgba(60, 54, 63, 0.5);
+}
+.item:hover h2{
+    background-color:  rgba(60, 54, 63, 0.7);
+    left: 0;
+}
+.item:hover p{
+    left: 0;
+}
+footer{
+    background-color: black;
+    width: 100%;
+    height: 100px;
+}
+#footer_continer{
+    width: 10%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 1.3rem 0rem;
+}
+footer #footer_continer img{
+    width: 4rem;
+    height: 4rem;
+    margin-left: 1rem;
+}
+
+
